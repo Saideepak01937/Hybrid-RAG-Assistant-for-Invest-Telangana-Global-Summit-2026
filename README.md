@@ -172,4 +172,4 @@ The tests cover input validation and fixed chunking and need no API key.
 - **Other vector stores:** replace FAISS with Chroma in `ingestion.py` and `retrieval.py`.
 
 ## Author
-B.Pravallika (https://github.com/pravallika202/Hybrid-RAG-Assistant-2026)
+G. Saideepak (https://github.com/Saideepak01937/Hybrid-RAG-Assistant-for-Invest-Telangana-Global-Summit-2026)
