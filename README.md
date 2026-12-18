@@ -61,7 +61,7 @@ hybrid_rag/
 1. **Get a free API key:** <https://aistudio.google.com/apikey>
 2. **Clone and install**
    ```bash
-   git clone https://github.com/pravallika202/Hybrid-RAG-Assistant-2026
+   git clone (https://github.com/Saideepak01937/Hybrid-RAG-Assistant-for-Invest-Telangana-Global-Summit-2026)
    cd Hybrid-RAG-Assistant-2026
    python -m pip install -r requirements.txt
    ```
